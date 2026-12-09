@@ -1,0 +1,7 @@
+# This project is a plain Node/Express app, not an Expo app. The front-end is
+# already pre-built static files in static/public, so there is nothing to
+# compile — just publish that folder. These settings override the
+# auto-detected "expo export -p web" build command and "dist" publish folder.
+[build]
+  command = "echo 'No build step needed: publishing static/public'"
+  publish = "static/public"
